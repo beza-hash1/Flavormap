@@ -1,4 +1,5 @@
 import {Link} from 'react-router-dom'
+
 import logo from '../../assets/logo.png'
 function Navbar(){
     return(
@@ -8,7 +9,8 @@ function Navbar(){
 <img src={logo} className="w-35 h-15 object-contain" alt="FlavorMap" />
 </Link>
 <div className="flex items-center gap-6 text-[#252923] text-sm transition-colors hover:text-[#CB5B57] ">
-    <Link to="/">Discover</Link>
+    <Link to="/">Home</Link>
+    <Link to="/discover">Discover</Link>
     <Link to="/categories">Categories</Link>
     <Link to="/meal-planner">Meal Planner</Link>
     <Link to="/favorites">Favorites</Link>
