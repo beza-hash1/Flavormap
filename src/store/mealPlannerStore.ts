@@ -1,6 +1,7 @@
 import { create } from "zustand"
-import { persist } from "zustand/middleware"
+import { persist, createJSONStorage } from "zustand/middleware"
 import type { Meal } from "../types/recipe"
+import { userScopedStorage } from "./userStorage"
 
 export type MealType = "Breakfast" | "Lunch" | "Dinner"
 
@@ -57,6 +58,8 @@ export const useMealPlannerStore = create<MealPlannerState>()(
         }),
         {
             name: "flavormap-meal-plan",
+            storage: createJSONStorage(() => userScopedStorage),
+            skipHydration: true,
         }
     )
 )
