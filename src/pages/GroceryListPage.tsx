@@ -7,7 +7,7 @@ import {
     ShoppingCart,
     Plus,
     Pencil,
-    X,
+
 } from "lucide-react"
 
 import { useMealPlannerStore } from "../store/mealPlannerStore"
@@ -49,9 +49,7 @@ function GroceryListPage() {
         (state) => state.checkedItems
     )
 
-    const addFavoriteRecipe = useGroceryListStore(
-        (state) => state.addFavoriteRecipe
-    )
+   
 
     const removeFavoriteRecipe = useGroceryListStore(
         (state) => state.removeFavoriteRecipe
