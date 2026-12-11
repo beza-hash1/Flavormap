@@ -6,7 +6,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
 
   console.log('Vite URL exists:', !!env.VITE_SUPABASE_URL)
-  console.log('Vite key exists:', !!env.VITE_SUPABASE_PUBLISHABLE_KEY)
+console.log('Vite key exists:', !!env.VITE_SUPABASE_ANON_KEY)
 
   return {
     plugins: [react(), tailwindcss()],
